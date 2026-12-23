@@ -1,3 +1,4 @@
+;;; cpp  -*- lexical-binding: t; -*-
 (use-package clang-format)
 
 (use-package cmake-mode
