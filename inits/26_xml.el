@@ -1,3 +1,4 @@
+;;; xml  -*- lexical-binding: t; -*-
 (require 'hideshow)
 (require 'sgml-mode)
 (require 'nxml-mode)
