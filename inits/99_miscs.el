@@ -1,3 +1,4 @@
+;;; miscs  -*- lexical-binding: t; -*-
 ;;; uniquify settings
 (use-package parseedn)
 (use-package uniquify
