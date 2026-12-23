@@ -1,3 +1,4 @@
+;;; multicolumn  -*- lexical-binding: t; -*-
 (use-package multicolumn
   :config
   (multicolumn-global-mode 1)

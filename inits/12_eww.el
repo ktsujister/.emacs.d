@@ -1,4 +1,4 @@
-;;; eww settings
+;;; eww settings  -*- lexical-binding: t; -*-
 (defvar eww-disable-colorize t)
 (defun shr-colorize-region--disable (orig start end fg &optional bg &rest _)
   (unless eww-disable-colorize
