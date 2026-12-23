@@ -1,4 +1,4 @@
-;;; ruby-mode
+;;; ruby-mode  -*- lexical-binding: t; -*-
 
 (use-package rbenv
   :ensure t

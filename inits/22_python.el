@@ -1,3 +1,4 @@
+;;; python  -*- lexical-binding: t; -*-
 (use-package elpy
   :after flycheck
   :config
