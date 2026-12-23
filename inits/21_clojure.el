@@ -1,4 +1,4 @@
-;; clojure
+;; clojure  -*- lexical-binding: t; -*-
 (defun my-clojure-mode-hook ()
   (clj-refactor-mode 1)
   (yas-minor-mode 1) ; for adding require/use/import statements
@@ -12,7 +12,7 @@
   :after (highlight-parentheses paredit)
   :config
   (add-hook 'clojure-mode-hook
-	    '(lambda ()
+	    (lambda ()
 	       (paredit-mode 1)
 	       (highlight-parentheses-mode 1)
 	       (clj-refactor-mode 1)
@@ -27,7 +27,7 @@
   :after (clojure-mode paredit highlight-parentheses)
   :config
   (add-hook 'cider-repl-mode-hook
-	    '(lambda ()
+	    (lambda ()
 	       (paredit-mode 1)
 	       (highlight-parentheses-mode 1)
 	       (local-set-key "\C-h" 'paredit-backward-delete)))
@@ -35,7 +35,7 @@
   (setq cider-repl-print-length 100)
   (add-hook
    'cider-popup-buffer-mode-hook
-   '(lambda ()
+   (lambda ()
       (local-set-key "\C-g" 'cider-popup-buffer-quit)))
   (setq cider-auto-select-error-buffer t)
   ;; (setq cider-popup-stacktraces-in-repl t)
