@@ -1,4 +1,4 @@
-;; hooks
+;; hooks  -*- lexical-binding: t; -*-
 
 (add-hook
  'html-mode-hook
