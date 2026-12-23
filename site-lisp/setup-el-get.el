@@ -1,4 +1,4 @@
-;;; package --- Summary
+;;; setup-el-get.el --- Summary  -*- lexical-binding: t; -*-
 ;;; el-get related setup
 ;;; Commentary:
 ;;; Code:

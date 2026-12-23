@@ -1,4 +1,4 @@
-;;; package --- Summary
+;;; setup-straight.el --- Summary  -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;; Code:
 

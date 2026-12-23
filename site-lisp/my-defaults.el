@@ -1,4 +1,4 @@
-;;; package --- Summary
+;;; my-defaults.el --- Summary  -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;; Code:
 
