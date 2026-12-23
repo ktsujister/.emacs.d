@@ -1,4 +1,4 @@
-;;; keymaps
+;;; keymaps  -*- lexical-binding: t; -*-
 (global-set-key [f1] 'help-for-help)
 (global-set-key [f2] 'eshell)
 (global-set-key [f3] 'mew)

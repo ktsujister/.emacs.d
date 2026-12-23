@@ -1,4 +1,4 @@
-;;; mew settings.
+;;; mew settings.  -*- lexical-binding: t; -*-
 (autoload 'mew "mew" nil t)
 (autoload 'mew-send "mew" nil t)
 (autoload 'mew-user-agent-compose "mew" nil t)
