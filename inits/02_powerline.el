@@ -15,6 +15,8 @@
   (powerline-evil-insert-face  ((t (:background "white" :foreground "blue"    :inherit powerline-evil-base-face))))
   (powerline-evil-motion-face  ((t (:background "white" :foreground "magenta" :inherit powerline-evil-base-face))))
   (powerline-evil-normal-face  ((t (:background "black" :foreground "green"   :inherit powerline-evil-base-face))))
+  ;; Upstream defines this face as inheriting from itself; break the cycle.
+  (powerline-evil-operator-face ((t (:background "white" :foreground "cyan"   :inherit powerline-evil-base-face))))
   (powerline-evil-replace-face ((t (:background "white" :foreground "red"     :inherit powerline-evil-base-face))))
   (powerline-evil-visual-face  ((t (:background "black" :foreground "yellow"  :inherit powerline-evil-base-face))))
   ;; (powerline-evil-base-face   ((nil (:background "black" :inherit mode-line))))
