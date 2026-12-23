@@ -1,3 +1,4 @@
+;;; treesitter  -*- lexical-binding: t; -*-
 ;; (use-package treesit
 ;;   :defer 1
 ;;   :config

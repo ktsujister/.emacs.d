@@ -1,3 +1,4 @@
+;;; init.el  -*- lexical-binding: t; -*-
 ;; (setq debug-on-error t)
 
 (setq byte-compile-warnings '(not cl-functions obsolete))

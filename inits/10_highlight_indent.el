@@ -1,3 +1,4 @@
+;;; highlight_indent  -*- lexical-binding: t; -*-
 ;;; works better with `(setq solarized-termcolors 256)` in init.el
 (use-package highlight-indent-guides
   :defer t

@@ -1,3 +1,4 @@
+;;; evil  -*- lexical-binding: t; -*-
 ;; (el-get-bundle evil :build (("make")) :info nil)
 
 (use-package evil

@@ -1,3 +1,4 @@
+;;; company  -*- lexical-binding: t; -*-
 (use-package company
   :bind
   (:map company-active-map

@@ -1,3 +1,4 @@
+;;; magit  -*- lexical-binding: t; -*-
 (use-package magit
   :ensure t
   :bind ("C-c g" . magit-status)

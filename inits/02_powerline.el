@@ -1,3 +1,4 @@
+;;; powerline  -*- lexical-binding: t; -*-
 (use-package powerline
   :ensure t)
 (use-package powerline-evil

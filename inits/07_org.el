@@ -1,3 +1,4 @@
+;;; org  -*- lexical-binding: t; -*-
 (use-package org
   :straight nil
   :mode (("\\.org$" . org-mode))
